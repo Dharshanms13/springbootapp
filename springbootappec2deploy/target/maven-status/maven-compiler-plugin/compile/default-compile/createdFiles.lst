@@ -1,0 +1,4 @@
+com\example\springbootappec2\Application.class
+com\example\springbootappec2\StreamLambdaHandler.class
+com\example\springbootappec2\samplecontroller\SampleControllerEC2.class
+com\example\springbootappec2\controller\PingController.class
